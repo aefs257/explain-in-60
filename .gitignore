@@ -1,0 +1,16 @@
+# Rendered / generated media (regenerate from the scripts; finals live in Picsart Drive)
+*.mp4
+*.wav
+*.m4a
+vo/
+# TTS models, virtualenvs, caches
+models/
+tts/
+*.onnx
+*.bin
+__pycache__/
+.venv/
+venv/
+# Secrets
+.env
+.env.*
